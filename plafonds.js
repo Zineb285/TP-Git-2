@@ -1,0 +1,1 @@
+const PLAFOND_JOUR = 5000;
